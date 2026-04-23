@@ -1,0 +1,5 @@
+{
+  "name": "Noise Canvas",
+  "description": "An experimental art experience where your voice and sounds become unique generative monochrome paintings.",
+  "requestFramePermissions": ["microphone"]
+}
